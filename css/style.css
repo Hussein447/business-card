@@ -1,0 +1,166 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: skyblue;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    height:100vh;
+    margin-top: 50px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.circle {
+    position: absolute;
+    top: -45px;
+    right: -50px;
+    width: 150px;
+    height: 150px;
+    background-color: rgb(57, 57, 255);
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    border-bottom-right-radius: 60%;
+    border-bottom-left-radius: 110%;
+    z-index: 2;
+}
+
+.circle_2 {
+    position: absolute;
+    top: 15px;
+    right: -115px;
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    border-bottom-right-radius: 60%;
+    border-bottom-left-radius: 110%;
+    z-index: 1;
+}
+
+.line-right {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 1px;
+    height: calc(100% - 30px);
+    background-color: white;
+}
+
+.line-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    width: calc(100% - 30px);
+    height: 1px;
+    background-color: white;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    margin-top: 50px;
+    background-color: lightblue;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width:550px;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+
+}
+
+.profile-img {
+    margin-right:20px;
+    width: 100px;
+    height: 100px;
+    border: 4px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: start;
+}
+
+.profile {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.username {
+    font-weight: bold;
+}
+
+.bio {
+    margin-top: 5px;
+    font-size: 18px;
+    color: #555;
+}
+
+.stats {
+    width: 100%;
+    max-width: 270px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.follow-btn{
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding:12px 28px;
+    text-align: center;
+    width: 135px;
+    font-weight: bold;
+}
+
+.profile-btn {
+    background-color: lightblue;
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding:12px 28px;
+    text-align: center;
+    width: 135px;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.profile h1 {
+    margin: 0;
+}
+
+.username {
+    margin: 0;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.stat p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
